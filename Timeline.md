@@ -57,7 +57,14 @@
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
-        <TD>Add preset profiles. </TD> 
+        <TD>Add preset profiles. <BR>
+        <BR>Summary:
+        <BR>- User would select subjects, plot type, date range, and saved into database.
+        <BR>- Next time when user would click on the saved profile from presets.
+        <BR>- User will not have to re-select all the fields. <BR>
+        <BR>Ideas for saving to database: 
+        <BR>- Does the user just click save? Or should user type a name and then click save profile?
+        </TD> 
     </TR> 
 </TABLE>
 <br>
