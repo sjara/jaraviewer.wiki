@@ -35,7 +35,7 @@
 <br>
 <TABLE  CELLPADDING=2>
     <TR> 
-        <TH COLSPAN=2>Week 7: May 17</TH>     
+        <TH COLSPAN=2>Week 7: May 10</TH>     
     </TR> 
     <TR> 
         <TD><b>HongLu Xu</b></TD> 
@@ -70,7 +70,7 @@
 <br>
 <TABLE  CELLPADDING=2>
     <TR> 
-        <TH COLSPAN=2>Week 8: May 24</TH>     
+        <TH COLSPAN=2>Week 8: May 17</TH>     
     </TR> 
         <TR> 
         <TD><b>HongLu Xu</b></TD> 
@@ -99,7 +99,7 @@
 <br>
 <TABLE  CELLPADDING=2>
     <TR> 
-        <TH COLSPAN=2>Week 9: May 31</TH>     
+        <TH COLSPAN=2>Week 9: May 24</TH>     
     </TR> 
         <TR> 
         <TD><b>HongLu Xu</b></TD> 
