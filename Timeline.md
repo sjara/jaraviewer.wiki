@@ -93,7 +93,8 @@
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
-        <TD>Continue working on preset profiles.<BR>Integrate with the rest of the system, testings</TD> 
+        <TD>Continue working on preset profiles, need to work on saving and loading the preset data
+.<BR>Integrate with the rest of the system, testings</TD> 
     </TR> 
 </TABLE>
 <br>
