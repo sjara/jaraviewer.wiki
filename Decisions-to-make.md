@@ -9,6 +9,7 @@ When appropriate, a question may be moved into a Github issue and deleted from h
     doc (folder for documentation)
     resources (folder for resources such as icons)
     templates (folder for html files for frontend)
+    test (folder for developers to test code)
 
 ## Things to do
 * How much control should the user have over the layout?
