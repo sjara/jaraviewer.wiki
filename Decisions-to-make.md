@@ -1,5 +1,15 @@
 When appropriate, a question may be moved into a Github issue and deleted from here.
 
+## Main structure of the package:
+    README (general description of the project)
+    AUTHORS (list of authors)
+    INSTALL (installation instructions)
+    jaraviewerapp.py (main script to run)
+    settings_example.py (template of settings file)
+    doc (folder for documentation)
+    resources (folder for resources such as icons)
+    templates (folder for html files for frontend)
+
 ## Things to do
 * How much control should the user have over the layout?
 * Graphing returning file paths or just files?
