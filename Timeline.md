@@ -89,7 +89,8 @@
     </TR> 
     <TR> 
         <TD><b>Lei Li</b></TD> 
-        <TD>finish the array data module implement and debug</TD> 
+        <TD>create a html template for the plot display.(role change from back_end to front_end)
+        </TD> 
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
