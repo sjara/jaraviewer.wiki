@@ -4,6 +4,7 @@ Welcome to the jaraviewer wiki!
 * [[Web framework]]
 * [[Plotting library]]
 * [[Alarms]]
+* [[plot html]]
 
 ## Other docs
 * [[Decisions to make]]
