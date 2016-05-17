@@ -93,7 +93,11 @@
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
-        <TD>Continue working on preset profiles, need to work on saving and loading the preset data.<BR>Add a “modify.html” page for user to add, delete subject on web</TD> 
+        <TD>Continue working on preset profiles, need to work on saving and loading the preset data.<BR>Add a “modify.html” page for user to add, delete subject on web
+        
+        <BR>Update: User can save current selections onto local storage, and then click on the saved profile, and make edits on the form side (select/deselect subjects and plot types, as well as changing the date ranges and column numbers).
+        </TD> 
+
     </TR> 
 </TABLE>
 <br>
