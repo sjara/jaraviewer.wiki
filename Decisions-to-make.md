@@ -5,7 +5,7 @@ When appropriate, a question may be moved into a Github issue and deleted from h
     AUTHORS (list of authors)
     INSTALL (installation instructions)
     jaraviewerapp.py (main script to run)
-    settings_example.py (template of settings file)
+    settings_EXAMPLE.py (template of settings file)
     doc (folder for documentation)
     resources (folder for resources such as icons)
       |_ line.svg
