@@ -9,7 +9,9 @@ When appropriate, a question may be moved into a Github issue and deleted from h
     doc (folder for documentation)
     resources (folder for resources such as icons)
     templates (folder for html files for frontend)
-    alarms (folder for the alarms module)
+      |_ index.html (front-end, main user interface)
+    alarm (folder for the alarms module)
+      |_ alarm.py (module defining classes for the alarms)
     test (folder for developers to test code)
 
 ## Things to do
