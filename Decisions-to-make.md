@@ -12,6 +12,7 @@ When appropriate, a question may be moved into a Github issue and deleted from h
       |_ licenses.txt (describing where resources came from and licenses)
     templates (folder for html files for frontend)
       |_ index.html (front-end, main user interface)
+      |_ flot.html (template for results page with plots)
     static (folder for CSS)
       |_ stylesheet.css
     alarm (folder for the alarms module)
