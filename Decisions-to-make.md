@@ -8,8 +8,12 @@ When appropriate, a question may be moved into a Github issue and deleted from h
     settings_example.py (template of settings file)
     doc (folder for documentation)
     resources (folder for resources such as icons)
+      |_ line.svg
+      |_ licenses.txt (describing where resources came from and licenses)
     templates (folder for html files for frontend)
       |_ index.html (front-end, main user interface)
+    static (folder for CSS)
+      |_ stylesheet.css
     alarm (folder for the alarms module)
       |_ alarm.py (module defining classes for the alarms)
     test (folder for developers to test code)
