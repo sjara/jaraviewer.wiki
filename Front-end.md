@@ -1,6 +1,6 @@
 ## Things to include in the developer's documentation
 
-Here are some examples of what should be included in the developer's documentation:
+Below are some examples of what should be included in the developer's documentation. This is **not an exhaustive list**, you should add whatever else you think is relevant:
 * What files are part of your module?
 * What other files does it interact with or depend on?
 * What libraries are used? what is each library used for? (this is what you wrote on Slack)
