@@ -1,3 +1,13 @@
+## Things to include in the developer's documentation
+
+Below are some examples of what should be included in the developer's documentation. This is **not an exhaustive list**, you should add whatever else you think is relevant:
+* How to install the system and set up the sender's email information?
+* What files are part of your module and what does each of them do?
+* What does your module depend on? what is each library or module used for?
+* How could one add a new type of alarm besides the ones already implemented? what file/function to change? Give a brief example.
+* How could one change what is sent in the emails? what file/function to change?
+
+
 # User documentation #
 
 ## Setting up alarm ##
