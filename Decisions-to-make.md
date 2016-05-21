@@ -1,6 +1,8 @@
 When appropriate, a question may be moved into a Github issue and deleted from here.
 
 ## Main structure of the package:
+The recommended structure of a Flask project can be found [here](http://exploreflask.readthedocs.io/en/latest/organizing.html). Our structure is below:
+
     README (general description of the project)
     AUTHORS (list of authors)
     INSTALL (installation instructions)
