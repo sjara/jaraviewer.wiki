@@ -9,14 +9,15 @@ The recommended structure of a Flask project can be found [here](http://exploref
     jaraviewerapp.py (main script to run)
     settings_EXAMPLE.py (template of settings file)
     doc (folder for documentation)
-    resources (folder for resources such as icons)
-      |_ line.svg
-      |_ licenses.txt (describing where resources came from and licenses)
     templates (folder for html files for frontend)
       |_ index.html (front-end, main user interface)
       |_ flot.html (template for results page with plots)
-    static (folder for CSS)
+    static (folder for CSS and icons)
       |_ stylesheet.css
+      |_ line.png
+    resources (folder for resources such as the source of icons)
+      |_ line.svg
+      |_ licenses.txt (describing where resources came from and licenses)
     alarm (folder for the alarms module)
       |_ alarm.py (module defining classes for the alarms)
     test (folder for developers to test code)
