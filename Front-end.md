@@ -7,7 +7,7 @@ Below are some examples of what should be included in the developer's documentat
 * How is the list of subjects stored? (something in javascript or in the back-end?)
 * How are the profiles stored? (something in javascript or in the back-end?)
 * How to change the style of a widget from the front-end? (give an example of how to change the color of buttons or something like that, and where to find the appropriate CSS files)
-* How to add a new parameter to the front end? (give an example of what would need to change if we want to add a menu for selecting the width of the plots. Describe briefly what would need to change in each file? html, css, backend)
+* How to add a new parameter to the front end? (give an example of what would need to change if we want to add a menu for selecting the width of the plots. Describe briefly what would need to change in each file: html, css, backend)
 * How to add new data to the profiles? (give an example of how to add a parameter, such as the column number, to the profiles).
 
 Also these questions, but maybe they should be answered by the back-end people:
