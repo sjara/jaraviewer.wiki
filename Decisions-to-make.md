@@ -11,7 +11,7 @@ The recommended structure of a Flask project can be found [here](http://exploref
     doc (folder for documentation)
     templates (folder for html files for frontend)
       |_ index.html (front-end, main user interface)
-      |_ flot.html (template for results page with plots)
+      |_ plots.html (template for results page with plots)
     static (folder for CSS and icons)
       |_ stylesheet.css
       |_ line.png
