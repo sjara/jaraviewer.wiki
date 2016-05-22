@@ -2,9 +2,11 @@ Welcome to the jaraviewer wiki!
 
 ## Subprojects
 * [[Front-end]] (see also [[Web framework]])
-* [[Plotting library]]
+* [[Back-end]]
+ * [[Plotting library]]
+ * [[plot html]]
 * [[Alarms]]
-* [[plot html]]
+
 
 ## Other docs
 * [[Decisions to make]]
