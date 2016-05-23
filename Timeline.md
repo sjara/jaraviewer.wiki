@@ -124,6 +124,6 @@
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
-        <TD><BR>Integrate with the rest of the system, testings, and finalize developer documentations.</TD> 
+        <TD>Integrate with the rest of the system, testings, and finalize developer documentations.</TD> 
     </TR>  
 </TABLE>
