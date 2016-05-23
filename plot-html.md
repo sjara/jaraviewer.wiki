@@ -15,12 +15,12 @@ bootstrap.min.css
 	
     <tr class="row1">
                 <!-- the first mice -->
-		<td><h1 style="width:100px;left: 0; top: 2">mice 1</h1></td>
-		<td><img  style="width:350px" src="./line-chart.png" /></td>
-        <td><img  style="width:350px" src="./line-chart.png" /></td>
-		<td><img  style="width:350px" src="./line-chart.png" /></td>
+		<td><h1 style="width:100px;left: 0; top: 2">mice 1</h1></td> <!-- title -->
+		<td><img  style="width:350px" src="./line-chart.png" /></td> <!-- images -->
+                <td><img  style="width:350px" src="./line-chart.png" /></td> <!-- images -->
+		<td><img  style="width:350px" src="./line-chart.png" /></td> <!-- images -->
                 
-                <!--empty space-->
+                <!--empty space for separate the mice-->
 		<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
                 
                 <!--the second mice-->
@@ -29,7 +29,8 @@ bootstrap.min.css
         <td><img  style="width:350px" src="./line-chart.png" /></td>
 		<td><img  style="width:350px" src="./line-chart.png" /></td>
     </tr>
-</table>`
+</table>
+`
 
 * dynamic
     * The dynamic_plot.html will generate all the plots in dynamic format. I means if the users do not select the columns number, then all the plots will be change their layout automatically when users re-size the window.
