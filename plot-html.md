@@ -6,7 +6,7 @@ bootstrap.min.css
 * static 
     * The static_plot.html will make the plots by columns, and all the plots will display as a static size, when the plots are outside the view and the user could use the horizontal scroll bar to see them.
 
-<p>code structure:</p>
+<p><strong>code structure:</strong></p>
 
 
 ```html
@@ -34,7 +34,7 @@ bootstrap.min.css
 
 * dynamic
     * The dynamic_plot.html will generate all the plots in dynamic format. I means if the users do not select the columns number, then all the plots will be change their layout automatically when users re-size the window.
-<p>code structure:</p>
+<p><strong>code structure:</strong></p>
 
 ```html
 <!-- one row -->
@@ -54,5 +54,5 @@ bootstrap.min.css
 		  <div class="col-sm-6 col-sm-4"><img class="thumbnail img-responsive" src="./line-chart.png"></a></div><!-- images -->
 		  <div class="col-sm-6 col-sm-4"><img class="thumbnail img-responsive" src="./line-chart.png"></a></div><!-- images -->
 		  </div>
-	  </div>
+</div>
 ```
