@@ -9,7 +9,7 @@ bootstrap.min.css
 <p>code layout:</p>
 
 
-`
+'''
 <!-- first row -->
 <table cellpadding="0" cellspacing="0" border="0">
 	
@@ -30,7 +30,7 @@ bootstrap.min.css
 		<td><img  style="width:350px" src="./line-chart.png" /></td>
     </tr>
 </table>
-`
+'''
 
 * dynamic
     * The dynamic_plot.html will generate all the plots in dynamic format. I means if the users do not select the columns number, then all the plots will be change their layout automatically when users re-size the window.
