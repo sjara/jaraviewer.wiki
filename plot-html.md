@@ -9,7 +9,7 @@ bootstrap.min.css
 <p>code layout:</p>
 
 
-```
+```html
 <!-- first row -->
 <table cellpadding="0" cellspacing="0" border="0">
 	
