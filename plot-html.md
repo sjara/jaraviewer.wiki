@@ -5,7 +5,8 @@ bootstrap.min.css
 <h3>Format(static,dynamic)</h3><hr>
 * static 
     * The static_plot.html will make the plots by columns, and all the plots will display as a static size, when the plots are outside the view and the user could use the horizontal scroll bar to see them.
-code layout:
+
+<p>code layout:</p>
 
 <!-- first row -->
 `<table cellpadding="0" cellspacing="0" border="0">
