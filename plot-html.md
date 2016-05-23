@@ -8,8 +8,10 @@ bootstrap.min.css
 
 <p>code layout:</p>
 
+
+`
 <!-- first row -->
-`<table cellpadding="0" cellspacing="0" border="0">
+<table cellpadding="0" cellspacing="0" border="0">
 	
     <tr class="row1">
                 <!-- the first mice -->
