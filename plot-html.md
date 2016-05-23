@@ -1,7 +1,7 @@
 <h3>Files import</h3><hr>
-static_plot.html<br>
-dynamic_polt.html<br>
-bootstrap.min.css(could be remote import, ex:
+* static_plot.html<br>
+* dynamic_polt.html<br>
+* bootstrap.min.css(could be remote import, ex:
 ```html
 <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
 ```
