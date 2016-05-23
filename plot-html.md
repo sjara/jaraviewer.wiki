@@ -34,6 +34,7 @@ bootstrap.min.css
 
 * dynamic
     * The dynamic_plot.html will generate all the plots in dynamic format. I means if the users do not select the columns number, then all the plots will be change their layout automatically when users re-size the window.
+
 <p><strong>code structure:</strong></p>
 
 ```html
