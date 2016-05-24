@@ -1,4 +1,3 @@
-#Plotting Library
 
 ##1. Introduction
 
