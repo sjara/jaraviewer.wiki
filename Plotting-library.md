@@ -1,68 +1,35 @@
-```FIXME: Fix formatting of this page```
+#Plotting Library
 
-```FIXME: Describe the final choice, what it does, what parameters it needs, and who defines where things are saved```
+##1. Introduction
 
-How should we generate the plots?
-* One idea is to generate SVG or PNG plots in Python (using jaratoolbox), save them to disk and load them on request.
-* Another idea is to use a javascript plotting library (such as D3.js) to render them directly on the webpage. See a list http://www.sitepoint.com/15-best-javascript-charting-libraries/
-* Last, there are tools that allow generating the plots online and linking to them. See for example the [issue about Plotly](/sjara/jaraviewer/issues/2).
+The plotting functionality of Jaraviewer is controlled in **plotgenerator.py**; this file uses the plotting functionality from the Jaratoolbox in order to create plots on request to be displayed in a generated HTML.
 
-Graph Generation, Notes/Recommendation (May 3, 2016)
-By: James Vargas-Witherell
+##2. Functionality
+
+The functionality of **plotgenerator.py** is as follows:
+1. First, the back-end calls **plotgenerator.Generate(plots)**, where **plots** is a list of dictionaries and each dictionary contains the data for a single graph. The conventions for each dictionary are as follows:
+    * 'type' : Contains the requested type of plot as a string. Accepted values are "psychometric", "summary", or "dynamics" 
+    * 'filename' : Contains the filename as the string. The filename should be in the format "mousename_YYYYMMDD_plotType.svg"
+    * 'data': Contains the raw data gained from the loadbehavior.FlexCategBehaviorData(behavFile,readmode='full') function in jaratoolbox
+
+2. The generator then iterates through that list, using the plot type field for each graph to create the requested plot for the data given (using the functions from Jaratoolbox), and saving them to an .svg file saved in the designated IMAGE_PATH directory from the settings file.
+3. Once the generator is done, it returns true to show that all plots finished successfully. If any plot uses a name not defined in the naming conventions ("psychometric", "dynamics", or "summary"), the generator returns false.
+
+##3. Decisions/Reasoning
+
+Through the process of creating this plot generator, we went through a number of trial and error stages. These decisions were as follows:
+
+###Using Jaratoolbox's Plotting Functions (matplotlib) V.S. Other Libraries
+
+During the early phases of this project, it was requested that we test the functionality of other more interactive options for plots. We tested both Plotly and Bokeh to see if they would work for our purposes; we found that whereas both were very pretty/useful, the interactivity that was desired broke at a certain number of plots per page. Considering the volume of data points per graph, as well as the desire to have around 20+ graphs per page, we decided that either the interactivity would have to be scrapped or we would have to spend more time researching other options. Due to time constraints, it was suggested that the functionality from Jaratoolbox that was already known to work be used for the plotting of our web framework. This was eventually agreed upon, and the plot generator was implemented through the use of the plotting functions within **behavioranalysis.py**. This also helped to simplify the back-end, as the previously mentioned functions take in the raw data directly (allowing us to skip the data processing step). 
+
+**PROS:**
+* Simplification of code
+* Avoided re-inventing the wheel
+
+**CONS:**
+* Harder to upgrade to a different plotting library in the future if desired.
+* Runs a bit slow (~5 seconds for 40 plots). Could be fixed with multi-threading/ better loop control
+* Plots are not interactive
 
 
-Plotting Frameworks:
-
-Bokeh: 
-
-Pros: 
--	Fast HTML generation 
--	Interactive plots
--	Can handle multiple plots up to a limit (see ‘testBokeh.py’ for an example of generation)
-
-Cons: 
--	Can’t handle the number of plots requested 
-o	Can handle up to about 5 with smaller data sets
--	Has some issues with generation requiring different variable names (once again, see code)
-
-Plotly:
-
-Pros: 
--	Very pretty plots, 
--	Allows for direct data comparison, 
--	MatPlotLib conversion built-in
-o	see: https://plot.ly/python/matplotlib-to-plotly-tutorial/ 
-
-Cons:
--	Offline mode is the only way to save plots locally
-o	To use unlimited online(private) storage a license would need to be purchased
--	Much slower than other two options
--	Subplots (may?) not support multiple types + way harder to implement than bokeh
-
-MatPlotLib/PyPlot:
-
-Pros: 
--	Can handle multiple plots on a page, 
--	code already has a start from previous software (faster to implement), 
--	we already know it works.
-
-Cons: 
--	Plots are simplistic 
-o	Not interactive 
--	Wouldn’t be much work to re-use code from the previous program to make the new one (not sure if this is an issue or not)
-
-Recommendation:
-
-My recommendation would be twofold:
--	Stick with MatPlotLib for the time being in order to generate multiple plots per page
-o	Simple to recode
-♣	Hardest part would be dynamically creating HTML, but that isn’t even that difficult
-o	We know it can do everything we want
-o	Could have a working module in less than a week
--	Look into a “Advanced Plot” mode
-o	Would allow the user to create a single, interactive plot
-♣	Limited options
-♣	Useful for getting into the nitty-gritty of a single set of data
-o	Would use one of the more powerful engines for this (Bokeh or Plotly)
-o	Allow the user to download that plot as a separate file as well for comparison sake.
-o	Second mode would be easy enough to create once the multi-plot mode is done, as with using the simpler framework the first module would be created fairly rapidly.
