@@ -1,31 +1,38 @@
-# Things to include in the developer's documentation
+#Developer's documentation
 
-Below are some examples of what should be included in the developer's documentation. This is **not an exhaustive list**, you should add whatever else you think is relevant:
-## What files are part of your module? (Front-End Files)
+Below are some examples of what should be included in the developer's documentation. This is **not an exhaustive list**, you should add whatever else you think is relevant
+
+
+
+## What files are part of your module?
  * templates/index.html
  * static/stylesheet.css
 
-## What other files does it interact with or depend on? (Front-End Files' Dependencies)
+
+## What other files does it interact with or depend on? (File's Dependencies)
  * Interacts with backend.py, backend_extend.py, and app.py for front-end testing
 
+
 ## What libraries are used? what is each library used for? (this is what you wrote on Slack)
- * Bootstrap
-    * Bootstrap it is a free and open-source front-end library. In addition, Bootstrap has good documentation with examples and demo online, which makes it easier for someone new like me to learn. Moreover, it has a good grid system and most of the HTML elements have already been styled.
- * Google jQuery CDN:
-    * Many users already have downloaded jQuery from Google or Microsoft when visiting another site. As a result, it will be loaded from cache when they visit our site, which leads to faster loading time. Also, most CDN's will make sure that once a user requests a file from it, it will be served from the server closest to them, which also leads to faster loading time.
+####Bootstrap
+Bootstrap it is a free and open-source front-end library. In addition, Bootstrap has good documentation with examples and demo online, which makes it easier for someone new like me to learn. Moreover, it has a good grid system and most of the HTML elements have already been styled.
+
+####Google jQuery CDN:
+Many users already have downloaded jQuery from Google or Microsoft when visiting another site. As a result, it will be loaded from cache when they visit our site, which leads to faster loading time. Also, most CDN's will make sure that once a user requests a file from it, it will be served from the server closest to them, which also leads to faster loading time.
 (http://www.w3schools.com/jquery/jquery_get_started.asp)
 
- * Date Range Picker
-    * A JavaScript component for choosing date ranges. Designed to work with the Bootstrap CSS framework. 
-      <br>Source: http://www.daterangepicker.com/
+####Date Range Picker
+A JavaScript component for choosing date ranges. Designed to work with the Bootstrap CSS framework. Can easily display two calendars.
+<br>Source: http://www.daterangepicker.com/
 
 
-## How is the list of subjects stored? (something in javascript or in the back-end?)
- * Stored in subject.txt by back-end
+## How is the list of subjects stored?
+Stored in subject.txt by back-end. 
 
 
 ## How are the profiles stored? (something in javascript or in the back-end?)
- * Stored in profile.txt by back-end, and then passed to index.html to generate saved profiles
+Stored in profile.txt by back-end, and then passed to index.html to generate saved profiles
+In addition, saved profiles are displayed with profileClickHandler() function in jQuery. (Source file in templates/index.html)
 
 
 ## How to change the style of a widget from the front-end? 
@@ -34,7 +41,6 @@ Below are some examples of what should be included in the developer's documentat
 ### Subjects:
 
 #### How to change button color:
-
 Subjects Buttons are dynamically created in back_end_extend.py, and passed as a variable in back_end.py to index.html
 In order to modify button style, locate back_end_extend.py, and edit input class.
 
@@ -61,7 +67,8 @@ More Bootstrap button classes can be found [here](http://v4-alpha.getbootstrap.c
 ####
 
 ###Plot Types:
-####How to change image --> in templates/index.html
+####How to change image?
+Locate in templates/index.html
 
 ``` html
 <div class="form-group">
@@ -90,6 +97,7 @@ More Bootstrap button classes can be found [here](http://v4-alpha.getbootstrap.c
 ```
 
 Add images to static/img folder, and identify new file path ``<img src="static/img/newfile.png"> ``.
+Images are currently in PNG format size 32x32. 
 
 
 ####How to change selected border color, thickness, style  --> static/css/stylesheet.css
