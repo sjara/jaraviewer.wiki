@@ -127,6 +127,25 @@ Border style: "inset" can pick other border style. More [CSS borders](http://www
 ## How to add a new parameter to the front end? 
 (give an example of what would need to change if we want to add a menu for selecting the width of the plots. Describe briefly what would need to change in each file: html, css, backend)
 
+Example: Selecting Width of Plots
+
+```html
+<div class="form-group">
+    <label class="control-label col-sm-2" for="width-num">Plot Width:</label>    
+        <div class="col-sm-6">
+            <select class="form-control" id="width-num" name="widthNum" required>
+                <option value="" selected disabled>Select Width Size</option>
+                <option value="-">-</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+        </select>
+    </div>
+</div>
+```
+
+This information will be send through POST when user submit form. And can be retrieved on back_end.py in the execute funtion with `width = str(request.form['widthNum'])`
+
 
 ## How to add new data to the profiles? 
 (give an example of how to add a parameter, such as the column number, to the profiles).
