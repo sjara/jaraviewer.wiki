@@ -17,8 +17,8 @@ Below are some examples of what should be included in the developer's documentat
 ## What libraries are used? what is each library used for? (this is what you wrote on Slack)
 ####Bootstrap
 Bootstrap it is a free and open-source front-end library. In addition, Bootstrap has good documentation with examples and demo online, which makes it easier for someone new like me to learn. Moreover, it has a good grid system and most of the HTML elements have already been styled.
-[Bootstrap Overview](http://getbootstrap.com/getting-started/) <br>
-[Bootstrap Component](http://getbootstrap.com/components/)
+<br>[Bootstrap Overview](http://getbootstrap.com/getting-started/)
+<br>[Bootstrap Component](http://getbootstrap.com/components/)
 
 ```FIXME: Add a link to bootstrap```
 <br>ADDED
@@ -157,3 +157,7 @@ This information will be send through POST when user submit form. And can be ret
 
 ## How to add new data to the profiles? 
 (give an example of how to add a parameter, such as the column number, to the profiles).
+
+
+
+## Here are the things that we did not had time to complete
