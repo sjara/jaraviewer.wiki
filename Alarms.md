@@ -1,16 +1,24 @@
+# Developer documentation #
+## Dependencies ##
+* Jaratoolbox - Used for finding and reading in data.
+* Alarm_settings.py - Used for getting the animals to check for data for, and the emails for who to alert.
+* auth.txt - Contains the user/pass for email sending account
+
+## Changing email messages ##
+The body and subject of each email are passed in when sendEmail is called. Simply changing the parameters when they are passed in would allow you to change the body/subject. If you want to always have the emails have the same body/subject, you can set them to a fixed string in the sendEmail function in the Alarm class.
+
+## Adding a new alarm ##
+To add a new alarm, you currently have to add your code for the alarm to the ``` alert() ``` function in the Alarm class in alarm.py. In the future, the alert method _should_ be abstracted out, although it is currently not.
+
 ## Things to include in the developer's documentation
 
 Below are some examples of what should be included in the developer's documentation. This is **not an exhaustive list**, you should add whatever else you think is relevant:
 * How to install the system and set up the sender's email information?
 * What files are part of your module and what does each one of them do?
-* What does your module depend on? what is each library or module used for?
 * How could one add a new type of alarm besides the ones already implemented? what file/function to change? Give a brief example.
-* How could one change what is sent in the emails? what file/function to change?
 
 
 # User documentation #
-```FIXME: the examples should be complete. Does the user write a script or runs these commands from a python console? what needs to be imported?```
- 
 ## Setting up alarm ##
 1. Install jaratoolbox as described in the jaratoolbox README
 2. Go to alarm_settings.py and fill in the contact_dict as described below. Currently all animal that you have data for must be in the dictionary, or it will cause a KeyError.
@@ -46,9 +54,9 @@ Below are some examples of what should be included in the developer's documentat
     ```
 
 ## Examples ##
-A working example of the alarms is in alarm.py. To run the example, simply call "alert.py" as the main module, like so;
+A working example of the alarms is in alarms.py. To run the example, simply call "alarms.py", like so;
     ```
-    $ python alarm.py
+    $ python alarms.py
     ```
 
 Note: This example requires alarm_settings.py to be properly setup, along with jaratoolbox.
