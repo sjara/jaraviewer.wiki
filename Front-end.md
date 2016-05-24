@@ -31,6 +31,35 @@ Below are some examples of what should be included in the developer's documentat
 ## How to change the style of a widget from the front-end? 
 (give an example of how to change the color of buttons or something like that, and where to find the appropriate CSS files)
 
+### Subjects:
+
+#### How to change button color:
+
+Subjects Buttons are dynamically created in back_end_extend.py, and passed as a variable in back_end.py to index.html
+In order to modify button style, locate back_end_extend.py, and edit input class.
+
+This is the function that generates subject buttons. (You may notice that they are actually input type checkbox. They look like regular buttons, however they function like checkboxes to allow users to select on more than subjects.)
+``` python
+def format_index(mic):
+    mouse_str = ""
+    count = 1
+    is_break = ""
+    for mouse in mic:
+        if count%4 == 0:
+            is_break = "<br>"
+        mouse_str += "<input type ='checkbox' id='{sub}' name='subject' value='{subj1}' class='hidden_subject'>	<label class='label_subject btn btn-primary' for='{sub2}'>	<div class='label_name'>{subj2}</div>	</label> {is_bre}".format(sub=mouse,subj1=mouse,sub2=mouse,subj2=mouse,is_bre=is_break)
+        count += 1
+        is_break = ""
+    return mouse_str
+
+```
+
+The button is displayed as a button using Bootstraps custom button styles. <br> 
+Simply change the label class to modify the button color. `<label class='label_subject btn btn-primary'>` <br>
+More Bootstrap button classes can be found [here](http://v4-alpha.getbootstrap.com/components/buttons/).
+
+####
+
 ###Plot Types:
 ####How to change image --> in templates/index.html
 
@@ -62,6 +91,7 @@ Below are some examples of what should be included in the developer's documentat
 
 Add images to static/img folder, and identify new file path ``<img src="static/img/newfile.png"> ``.
 
+
 ####How to change selected border color, thickness, style  --> static/css/stylesheet.css
 
 ``` css
@@ -71,13 +101,11 @@ Add images to static/img folder, and identify new file path ``<img src="static/i
 }
 ```
 
-Color: "#ff3333" replace with any other color. 
-More color options can be found with [HTML Color Picker](http://www.w3schools.com/colors/colors_picker.asp).
+Color: "#ff3333" replace with any other color. More color options can be found with [HTML Color Picker](http://www.w3schools.com/colors/colors_picker.asp). <br>
 
-Border thickness: "2px" adjust according to fit situation
+Border thickness: "2px" adjust according to fit situation <br>
 
-Border style: "inset" can pick other border style.
-More [CSS borders](http://www.w3schools.com/css/css_border.asp) options.
+Border style: "inset" can pick other border style. More [CSS borders](http://www.w3schools.com/css/css_border.asp) options.
 
 
 
