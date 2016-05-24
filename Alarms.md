@@ -9,13 +9,14 @@ Below are some examples of what should be included in the developer's documentat
 
 
 # User documentation #
-
+```FIXME: the examples should be complete. Does the user write a script or runs these commands from a python console? what needs to be imported?```
+ 
 ## Setting up alarm ##
 1. Install jaratoolbox as described in the jaratoolbox README
 2. Go to alarm_settings.py and fill in the contact_dict as described below. Currently all animal that you have data for must be in the dictionary, or it will cause a KeyError.
     * Fill in the list_of_animals with the animals that you want an alert when they have no data.
 3. Create an Alarm object, passing in all of the types of alerts you want into the constructor. Example:
-    ```
+    ```Python
     # Create an alarm that alerts you when an animal's average performance is below the passed in 
     # threshold. 
     belowAlarm = Alarm(threshold = 0.5, belowThreshold = True)
@@ -33,7 +34,7 @@ Below are some examples of what should be included in the developer's documentat
     ```
 
 4. After the alarm object is created, call "loadData()" on the alarm, and then call "alert()" to have it search through the data and send out alerts as necessary. Full example below:
-    ```
+    ```Python
     # Create a basic alarm object
     alarm = Alarm(threshold = 0.85, belowThreshold = True, missingData = True)
 
