@@ -9,11 +9,11 @@ The plotting functionality of Jaraviewer is controlled in **plotgenerator.py**; 
 The functionality of **plotgenerator.py** is as follows:
 1. First, the back-end calls **plotgenerator.Generate(plots)**, where **plots** is a list of dictionaries and each dictionary contains the data for a single graph. The conventions for each dictionary are as follows:
     
-    * 'type' : Contains the requested type of plot as a string. Accepted values are "psychometric", "summary", or "dynamics" 
+* 'type' : Contains the requested type of plot as a string. Accepted values are "psychometric", "summary", or "dynamics" 
    
-    * 'filename' : Contains the filename as the string. The filename should be in the format "mousename_YYYYMMDD_plotType.svg"
+* 'filename' : Contains the filename as the string. The filename should be in the format "mousename_YYYYMMDD_plotType.svg"
     
-    * 'data': Contains the raw data gained from the loadbehavior.FlexCategBehaviorData(behavFile,readmode='full') function in jaratoolbox
+* 'data': Contains the raw data gained from the loadbehavior.FlexCategBehaviorData(behavFile,readmode='full') function in jaratoolbox
 
 2. The generator then iterates through that list, using the plot type field for each graph to create the requested plot for the data given (using the functions from Jaratoolbox), and saving them to an .svg file saved in the designated IMAGE_PATH directory from the settings file.
 3. Once the generator is done, it returns true to show that all plots finished successfully. If any plot uses a name not defined in the naming conventions ("psychometric", "dynamics", or "summary"), the generator returns false.
