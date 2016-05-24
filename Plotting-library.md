@@ -7,6 +7,7 @@ The plotting functionality of Jaraviewer is controlled in **plotgenerator.py**; 
 ##2. Functionality
 
 The functionality of **plotgenerator.py** is as follows:
+
 1. First, the back-end calls **plotgenerator.Generate(plots)**, where **plots** is a list of dictionaries and each dictionary contains the data for a single graph. The conventions for each dictionary are as follows:
     
 * 'type' : Contains the requested type of plot as a string. Accepted values are "psychometric", "summary", or "dynamics" 
