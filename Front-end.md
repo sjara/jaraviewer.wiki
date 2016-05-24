@@ -17,14 +17,21 @@ Below are some examples of what should be included in the developer's documentat
 ## What libraries are used? what is each library used for? (this is what you wrote on Slack)
 ####Bootstrap
 Bootstrap it is a free and open-source front-end library. In addition, Bootstrap has good documentation with examples and demo online, which makes it easier for someone new like me to learn. Moreover, it has a good grid system and most of the HTML elements have already been styled.
+[Bootstrap Overview](http://getbootstrap.com/getting-started/) <br>
+[Bootstrap Component](http://getbootstrap.com/components/)
 
 ```FIXME: Add a link to bootstrap```
+<br>ADDED
 
 ####Google jQuery CDN:
 Many users already have downloaded jQuery from Google or Microsoft when visiting another site. As a result, it will be loaded from cache when they visit our site, which leads to faster loading time. Also, most CDN's will make sure that once a user requests a file from it, it will be served from the server closest to them, which also leads to faster loading time.
 (http://www.w3schools.com/jquery/jquery_get_started.asp)
 
 ```FIXME: What is it used for?```
+jQuery is a Javascript library that allows us to write Javascripts inside HTML files. "jQuery takes a lot of common tasks that require many lines of JavaScript code to accomplish, and wraps them into methods that you can call with a single line of code. jQuery also simplifies a lot of the complicated things from JavaScript, like AJAX calls and DOM manipulation."
+<br>More information can be found [here](http://www.w3schools.com/jquery/jquery_intro.asp)
+
+
 
 ####Date Range Picker
 A JavaScript component for choosing date ranges. Designed to work with the Bootstrap CSS framework. Can easily display two calendars.
