@@ -12,14 +12,19 @@ Below are some examples of what should be included in the developer's documentat
 ## What other files does it interact with or depend on? (File's Dependencies)
  * Interacts with backend.py, backend_extend.py, and app.py for front-end testing
 
+```FIXME: Let's review these names once we deploy the system```
 
 ## What libraries are used? what is each library used for? (this is what you wrote on Slack)
 ####Bootstrap
 Bootstrap it is a free and open-source front-end library. In addition, Bootstrap has good documentation with examples and demo online, which makes it easier for someone new like me to learn. Moreover, it has a good grid system and most of the HTML elements have already been styled.
 
+```FIXME: Add a link to bootstrap```
+
 ####Google jQuery CDN:
 Many users already have downloaded jQuery from Google or Microsoft when visiting another site. As a result, it will be loaded from cache when they visit our site, which leads to faster loading time. Also, most CDN's will make sure that once a user requests a file from it, it will be served from the server closest to them, which also leads to faster loading time.
 (http://www.w3schools.com/jquery/jquery_get_started.asp)
+
+```FIXME: What is it used for?```
 
 ####Date Range Picker
 A JavaScript component for choosing date ranges. Designed to work with the Bootstrap CSS framework. Can easily display two calendars.
