@@ -1,3 +1,7 @@
+```FIXME: Fix formatting of this page```
+
+```FIXME: Describe the final choice, what it does, what parameters it needs, and who defines where things are saved```
+
 How should we generate the plots?
 * One idea is to generate SVG or PNG plots in Python (using jaratoolbox), save them to disk and load them on request.
 * Another idea is to use a javascript plotting library (such as D3.js) to render them directly on the webpage. See a list http://www.sitepoint.com/15-best-javascript-charting-libraries/
