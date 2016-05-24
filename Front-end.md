@@ -143,6 +143,7 @@ Example: Selecting Width of Plots
     </div>
 </div>
 ```
+The code example above can be be used to add a new select tag for selecting plot width. Add this code to the index.html file to where you want it to be. It can be below or above other `<div class="form-group">`.
 
 This information will be send through POST when user submit form. And can be retrieved on back_end.py in the execute funtion with `width = str(request.form['widthNum'])`
 
