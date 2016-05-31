@@ -23,7 +23,7 @@ $  python jaraviewer.app
 ````
 Should we specify which version of python we are using?
 
-#### Go to address:
+#### Go to address: (type the following into your web browser)
 ````
 localhost:YOUR_PORT_NUMBER/jaraviewer
 ````
