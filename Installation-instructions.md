@@ -21,5 +21,15 @@
 $  cd to/Path/to/jaraviewer
 $  python jaraviewer.app
 ````
+Should we specify which version of python we are using?
+
+#### Go to address:
+````
+localhost:YOUR_PORT_NUMBER/jaraviewer
+````
+
+
+
+
 
 
