@@ -10,8 +10,16 @@
 ####Clone the code: 
 <br>```$ git clone https://github.com/sjara/jaraviewer.git```
 
+## Step 4:
 ####Settings files 
 <br>Duplicate the settings_EXAMPLE.py into settings.py, edit that file to serve the purpose of your project.
 <br>Note: Make sure image path exist in your directory.
+
+## Step 5:
+#### Run
+```` 
+$  cd to/Path/to/jaraviewer
+$  python jaraviewer.app
+````
 
 
