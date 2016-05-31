@@ -24,7 +24,7 @@
 #### Run
 ```` 
 $  cd to/Path/to/jaraviewer
-$  python jaraviewer.app
+$  python jaraviewerapp.py
 ````
 Should we specify which version of python we are using?
 
@@ -32,3 +32,5 @@ Should we specify which version of python we are using?
 ````
 localhost:YOUR_PORT_NUMBER/jaraviewer
 ````
+
+
