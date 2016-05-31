@@ -8,7 +8,35 @@
 The body and subject of each email are passed in when sendEmail is called. Simply changing the parameters when they are passed in would allow you to change the body/subject. If you want to always have the emails have the same body/subject, you can set them to a fixed string in the sendEmail function in the Alarm class.
 
 ## Adding a new alarm ##
-To add a new alarm, you currently have to add your code for the alarm to the ``` alert() ``` function in the Alarm class in alarm.py. In the future, the alert method _should_ be abstracted out, although it is currently not.
+To add a new alarm, a new boolean flag for the new alarm (that is by default set to False), the method to do the calculation, and then add the method call the the ```alert()``` method. Below is an example of adding a new alarm that sends an email when the average performance equals exactly 0.71:
+
+    <alarm.py>   
+    ...
+    def __init__(..., exactlyPoint71 = False, ...):
+        ...
+        self.exactlyPoint71 = exactlyPoint71
+        ...
+    ...
+    def exactlyPoint71Alarm(self, data):
+        if(self.calculateAverage(data) == 0.71):
+            message = "Average performance is exactly 0.71"
+            sendToAllSubscribers(message, "Alert: Average performance is exactly 0.71.")
+    ...
+    def alert(self):
+        ...
+        for path, data in self.behavData:
+            ...
+            if(self.subjectName in self.subjects):
+                ...
+                self.exactlyPoint71Alarm(data)
+    ...
+
+After the alarm is implemented in the alarm class, the only thing left to do is create a new alarm that uses it, as shown below.  
+
+    <alarms.py>
+    ...
+    exactAlarm = Alarm(exactlyPoint71 = True, subjects = ["animal1", "animal2"], subscribers = ["me@uoregon.edu"])
+    ...
 
 ## Things to include in the developer's documentation
 
@@ -21,40 +49,37 @@ Below are some examples of what should be included in the developer's documentat
 # User documentation #
 ## Setting up alarm ##
 1. Install jaratoolbox as described in the jaratoolbox README
-2. Go to alarm_settings.py and fill in the contact_dict as described below. Currently all animal that you have data for must be in the dictionary, or it will cause a KeyError.
-    * Fill in the list_of_animals with the animals that you want an alert when they have no data.
-3. Create an Alarm object, passing in all of the types of alerts you want into the constructor. Example:
+2. Go to alarm_settings.py and fill in the location to auth.txt 
+3. Create an Alarm object, passing in the relevant subjects, the "subscribers" (or those to email) of the alarm, and the types of alerts you want into the constructor. Example:
+    
     ```Python
-    # Create an alarm that alerts you when an animal's average performance is below the passed in 
-    # threshold. 
-    belowAlarm = Alarm(threshold = 0.5, belowThreshold = True)
+    # Create an alarm that alerts foo@uoregon.edu when adap021's
+    #  average performance is below the passed in threshold of 0.5. 
+    belowAlarm = Alarm(threshold = 0.5, belowThreshold = True, subjects = ["adap021"], subscribers = ["foo@uoregon.edu"])
 
-    # Create an alarm that alerts you when an animal's average performance is above the passed in
-    # threshold.
-    aboveAlarm = Alarm(threshold = 0.5, aboveThreshold = True)
+    # Create an alarm that alerts bar@uoregon.edu and baz@uoregon.edu when adap021 or adap022's average 
+    # performance is above the passed in threshold of 0.5.
+    aboveAlarm = Alarm(threshold = 0.5, aboveThreshold = True, subjects = ["adap021", "adap022"], subscribers = ["bar@uoregon.edu", "baz@uoregon.edu"])
 
-    # Create an alarm that alerts you when you have no data for any animal in the list_of_animals set
-    # in alarm_settings.py
-    missingAlarm = Alarm(missingData = True)
+    # Create an alarm that alerts foo@uoregon.edu when you have no data for adap033
+    missingAlarm = Alarm(missingData = True, subjects = ["adap033"], subscribers = ["foo@uoregon.edu"])
 
     # Create an alarm that does all of the above
-    multiAlarm = Alarm(threshold = 0.5, belowThreshold = True, aboveThreshold = True, missingData = True)
+    multiAlarm = Alarm(threshold = 0.5, belowThreshold = True, aboveThreshold = True, missingData = True, subjects = ["adap021, adap022, adap033"], subscribers = ["foo@uroegon.edu", "bar@uoregon.edu", "baz@uoregon.edu"])
     ```
 
-4. After the alarm object is created, call "loadData()" on the alarm, and then call "alert()" to have it search through the data and send out alerts as necessary. Full example below:
+4. After the alarm object is created, call "alert()" to have it search through the data and send out alerts as necessary. Full example below:
+
     ```Python
     # Create a basic alarm object
-    alarm = Alarm(threshold = 0.85, belowThreshold = True, missingData = True)
-
-    # Load the data into the alarm
-    alarm.loadData()
+    alarm = Alarm(threshold = 0.85, aboveThreshold = True, missingData = True, subjects = ["adap021"], subscribers = ["me@uoregon.edu"])
 
     # Have the alarm search for and send out any and all alerts.
     alarm.alert()
     ```
 
 ## Examples ##
-A working example of the alarms is in alarms.py. To run the example, simply call "alarms.py", like so;
+Working examples of the alarms are in alarms.py. To run the examples, uncomment them, and simply call "alarms.py", like so;
     ```
     $ python alarms.py
     ```
@@ -84,8 +109,5 @@ In the end, the decision was reached to simply protect the file by making it acc
 
 ## Settings file ##
 
-The settings file is simply a file that contains certain dictionaries and lists that the code requires. Each needed dictionary/list is described below:
-
-* contact_dict - As the name implies, this is the dictionary full of contact information for the alarm to use. The keys of the dictionary are animal names and the values are a list of researcher's emails to send an alert to when something with that animal is detected.
-
-* list_of_animals - Once again, as the name implies, this is a list of animals to check the data for. If any animal in this list has no data associated with it, the researchers whose emails are associated with that animal (as setup in contact_dict) will be alerted.  
+All flags in the settings file are documented below:
+* path_to_auth - The full path to auth.txt
