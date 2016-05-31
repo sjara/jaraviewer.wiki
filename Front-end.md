@@ -20,14 +20,10 @@ Bootstrap it is a free and open-source front-end library. In addition, Bootstrap
 <br>[Bootstrap Overview](http://getbootstrap.com/getting-started/)
 <br>[Bootstrap Component](http://getbootstrap.com/components/)
 
-```FIXME: Add a link to bootstrap```
-<br>ADDED
-
 ####Google jQuery CDN:
 Many users already have downloaded jQuery from Google or Microsoft when visiting another site. As a result, it will be loaded from cache when they visit our site, which leads to faster loading time. Also, most CDN's will make sure that once a user requests a file from it, it will be served from the server closest to them, which also leads to faster loading time.
 (http://www.w3schools.com/jquery/jquery_get_started.asp)
 
-```FIXME: What is it used for?```
 jQuery is a Javascript library that allows us to write Javascripts inside HTML files. "jQuery takes a lot of common tasks that require many lines of JavaScript code to accomplish, and wraps them into methods that you can call with a single line of code. jQuery also simplifies a lot of the complicated things from JavaScript, like AJAX calls and DOM manipulation."
 <br>More information can be found [here](http://www.w3schools.com/jquery/jquery_intro.asp)
 
