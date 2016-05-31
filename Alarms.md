@@ -1,8 +1,8 @@
 # User documentation #
 ## Setting up alarm ##
 1. Install jaratoolbox as described in the jaratoolbox README
-2. Go to alarm_settings.py and fill in the location to auth.txt 
-3. Create an Alarm object, passing in the relevant subjects, the "subscribers" (or those to email) of the alarm, and the types of alerts you want into the constructor. Example:
+2. Go to alarm_conf.py and fill in the location to auth.txt, and the filename of the logging file
+3. Create an Alarm object, passing in the relevant subjects, the "subscribers" (or those to email) of the alarm, whether to log the alarm, and the types of alerts you want into the constructor. Example:
     
     ```Python
     # Create an alarm that alerts foo@uoregon.edu when adap021's
@@ -13,8 +13,8 @@
     # performance is above the passed in threshold of 0.5.
     aboveAlarm = Alarm(threshold = 0.5, aboveThreshold = True, subjects = ["adap021", "adap022"], subscribers = ["bar@uoregon.edu", "baz@uoregon.edu"])
 
-    # Create an alarm that alerts foo@uoregon.edu when you have no data for adap033
-    missingAlarm = Alarm(missingData = True, subjects = ["adap033"], subscribers = ["foo@uoregon.edu"])
+    # Create an alarm with logging that alerts foo@uoregon.edu when you have no data for adap033
+    missingAlarm = Alarm(missingData = True, subjects = ["adap033"], log = True, subscribers = ["foo@uoregon.edu"])
 
     # Create an alarm that does all of the above
     multiAlarm = Alarm(threshold = 0.5, belowThreshold = True, aboveThreshold = True, missingData = True, subjects = ["adap021, adap022, adap033"], subscribers = ["foo@uroegon.edu", "bar@uoregon.edu", "baz@uoregon.edu"])
@@ -31,12 +31,12 @@
     ```
 
 ## Examples ##
-Working examples of the alarms are in alarms.py. To run the examples, uncomment them, and simply call "alarms.py", like so;
+Working examples of the alarms are in user_alarms.py. To run the examples, uncomment them, and simply call "alarms.py", like so;
     ```
-    $ python alarms.py
+    $ python user_alarms.py
     ```
 
-Note: This example requires alarm_settings.py to be properly setup, along with jaratoolbox.
+Note: This example requires alarm_conf.py to be properly setup, along with jaratoolbox.
 
 ## Securing password file ##
 To send an email for the alerts, the alarm needs both a username and a password to send the email from. This leads to an issue with how to secure the file containing the password, as the both password and email need to be in plaintext for the email sending methods to work. I've created a list of options below, detailing a list of pros and cons for each:
@@ -62,7 +62,11 @@ In the end, the decision was reached to simply protect the file by making it acc
 ## Settings file ##
 
 All flags in the settings file are documented below:
-* path_to_auth - The full path to auth.txt
+* PATH_TO_AUTH - The full path to auth.txt
+* LOG_FILENAME - The full path (including the filename) to the logging file
+
+## Logging ##
+If you want logging on for a certain alarm, pass in ```log = True``` to a given alarm constructor (make sure LOG_FILENAME in alarm_conf.py is setup properly). Logging writes information to a file as the program executes -- things such as debug messages, errors, and general information notices.    
 
 # Developer documentation #
 ## Dependencies ##
@@ -74,9 +78,9 @@ All flags in the settings file are documented below:
 Below each module relevant to the Alarm class is listed out, along with a description of what it does;
 
 * _alarm.py_ - Contains the Alarm class
-* _alarms.py_ - Contains and runs the user defined alarms
+* _user_alarms.py_ - Contains and runs the user defined alarms
 * _auth.txt_ - Contains the username/password for the email account that the sendEmail method in the Alarm class uses
-* _alarm_settings.py_ - Contains the path to auth.txt
+* _alarm_conf.py_ - Contains the path to auth.txt and the path to a logging file (if logging is enabled)
 
 ## Changing email messages ##
 The body and subject of each email are passed in when sendEmail is called. Simply changing the parameters when they are passed in would allow you to change the body/subject. If you want to always have the emails have the same body/subject, you can set them to a fixed string in the sendEmail function in the Alarm class.
@@ -115,7 +119,6 @@ After the alarm is implemented in the alarm class, the only thing left to do is 
 ## Extension ideas ##
 Below is a (non-comprehensive) list of ideas for extending the functionality of alarms:
 * Sending only one email per alarm, rather than one email per alert detected. This idea was scrapped due to time constraints, but is seemingly trivial to implement. It would simply require keeping a list of alerts generated and then sending them all out in one email once execution has finished. 
-* Adding logging.
 
 ## Things to include in the developer's documentation
 
