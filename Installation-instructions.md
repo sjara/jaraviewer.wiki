@@ -6,14 +6,15 @@
 
 ## Step 2: 
 ####Install dependencies (all packages)
-####Decide which one that is not in jaratoolbox and in jaraviewer, is it only Flask?
-#### How do we set up computer in lab for client to open 
+####Decide which one that is not in jaratoolbox and in jaraviewer, is it only Flask? And How do we set up computer in lab for client to open
 
 ## Step 3: 
-settings files
-git clone (jaraviewer address)
+####Clone the code: <br>
+```$ git clone https://github.com/sjara/jaraviewer.git```
 
 
-
+####Settings files <br>
+Duplicate the settings_EXAMPLE.py into settings.py, edit that file to serve the purpose of your project.
+Change the 
 
 
