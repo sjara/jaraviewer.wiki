@@ -22,7 +22,7 @@ Related files:
 "backend.py": Detailed functions and methods.
 
 Structure:
-![](https://drive.google.com/file/d/0B_HIffBcJGD3RzRwclJqSWZEcVk/view?usp=sharing)
+![](https://github.com/sjara/jaraviewer/blob/master/doc/back_end.png)
 
 Data:
 Subjects: settings.SUBJECT_PATH
