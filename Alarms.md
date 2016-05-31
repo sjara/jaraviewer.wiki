@@ -1,51 +1,3 @@
-# Developer documentation #
-## Dependencies ##
-* Jaratoolbox - Used for finding and reading in data.
-* Alarm_settings.py - Used for getting the animals to check for data for, and the emails for who to alert.
-* auth.txt - Contains the user/pass for email sending account
-
-## Changing email messages ##
-The body and subject of each email are passed in when sendEmail is called. Simply changing the parameters when they are passed in would allow you to change the body/subject. If you want to always have the emails have the same body/subject, you can set them to a fixed string in the sendEmail function in the Alarm class.
-
-## Adding a new alarm ##
-To add a new alarm, a new boolean flag for the new alarm (that is by default set to False), the method to do the calculation, and then add the method call the the ```alert()``` method. Below is an example of adding a new alarm that sends an email when the average performance equals exactly 0.71:
-
-    <alarm.py>   
-    ...
-    def __init__(..., exactlyPoint71 = False, ...):
-        ...
-        self.exactlyPoint71 = exactlyPoint71
-        ...
-    ...
-    def exactlyPoint71Alarm(self, data):
-        if(self.calculateAverage(data) == 0.71):
-            message = "Average performance is exactly 0.71"
-            sendToAllSubscribers(message, "Alert: Average performance is exactly 0.71.")
-    ...
-    def alert(self):
-        ...
-        for path, data in self.behavData:
-            ...
-            if(self.subjectName in self.subjects):
-                ...
-                self.exactlyPoint71Alarm(data)
-    ...
-
-After the alarm is implemented in the alarm class, the only thing left to do is create a new alarm that uses it, as shown below.  
-
-    <alarms.py>
-    ...
-    exactAlarm = Alarm(exactlyPoint71 = True, subjects = ["animal1", "animal2"], subscribers = ["me@uoregon.edu"])
-    ...
-
-## Things to include in the developer's documentation
-
-Below are some examples of what should be included in the developer's documentation. This is **not an exhaustive list**, you should add whatever else you think is relevant:
-* How to install the system and set up the sender's email information?
-* What files are part of your module and what does each one of them do?
-* How could one add a new type of alarm besides the ones already implemented? what file/function to change? Give a brief example.
-
-
 # User documentation #
 ## Setting up alarm ##
 1. Install jaratoolbox as described in the jaratoolbox README
@@ -111,3 +63,62 @@ In the end, the decision was reached to simply protect the file by making it acc
 
 All flags in the settings file are documented below:
 * path_to_auth - The full path to auth.txt
+
+# Developer documentation #
+## Dependencies ##
+* Jaratoolbox - Used for finding and reading in data.
+* Alarm_settings.py - Used for getting the animals to check for data for, and the emails for who to alert.
+* auth.txt - Contains the user/pass for email sending account
+
+## Module contents ##
+Below each module relevant to the Alarm class is listed out, along with a description of what it does;
+
+* _alarm.py_ - Contains the Alarm class
+* _alarms.py_ - Contains and runs the user defined alarms
+* _auth.txt_ - Contains the username/password for the email account that the sendEmail method in the Alarm class uses
+* _alarm_settings.py_ - Contains the path to auth.txt
+
+## Changing email messages ##
+The body and subject of each email are passed in when sendEmail is called. Simply changing the parameters when they are passed in would allow you to change the body/subject. If you want to always have the emails have the same body/subject, you can set them to a fixed string in the sendEmail function in the Alarm class.
+
+## Adding a new alarm ##
+To add a new alarm, a new boolean flag for the new alarm (that is by default set to False), the method to do the calculation, and then add the method call the the ```alert()``` method. Below is an example of adding a new alarm that sends an email when the average performance equals exactly 0.71:
+
+    <alarm.py>   
+    ...
+    def __init__(..., exactlyPoint71 = False, ...):
+        ...
+        self.exactlyPoint71 = exactlyPoint71
+        ...
+    ...
+    def exactlyPoint71Alarm(self, data):
+        if(self.calculateAverage(data) == 0.71):
+            message = "Average performance is exactly 0.71"
+            sendToAllSubscribers(message, "Alert: Average performance is exactly 0.71.")
+    ...
+    def alert(self):
+        ...
+        for path, data in self.behavData:
+            ...
+            if(self.subjectName in self.subjects):
+                ...
+                self.exactlyPoint71Alarm(data)
+    ...
+
+After the alarm is implemented in the alarm class, the only thing left to do is create a new alarm that uses it, as shown below.  
+
+    <alarms.py>
+    ...
+    exactAlarm = Alarm(exactlyPoint71 = True, subjects = ["animal1", "animal2"], subscribers = ["me@uoregon.edu"])
+    ...
+
+## Extension ideas ##
+Below is a (non-comprehensive) list of ideas for extending the functionality of alarms:
+* Sending only one email per alarm, rather than one email per alert detected. This idea was scrapped due to time constraints, but is seemingly trivial to implement. It would simply require keeping a list of alerts generated and then sending them all out in one email once execution has finished. 
+* Adding logging.
+
+## Things to include in the developer's documentation
+
+Below are some examples of what should be included in the developer's documentation. This is **not an exhaustive list**, you should add whatever else you think is relevant:
+* How to install the system and set up the sender's email information?
+
