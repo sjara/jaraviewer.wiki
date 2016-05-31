@@ -1,12 +1,46 @@
-## Things to include in the developer's documentation
+This is a communication module, which will transfer the data between modules.
 
-Below are some examples of what should be included in the developer's documentation. This is **not an exhaustive list**, you should add whatever else you think is relevant:
-* What does your module depend on? what is each library or module used for?
-* What files are part of your module and what does each one of them do?
-* How is the module structured (in general)? briefly, what does each class/method do?
-* What data does your module save? where does it save it? in what format?
-* In what format this module receives information from the front-end?
-* In what format this module sends information to the plotting library?
-* What would one need to change in this module when a new parameter is added to the front-end? (give an example of what would need to change if we want to add a parameter for selecting the width of the plots. Describe briefly what would need to change in each file.)
-* Why Flask? what other frameworks were evaluated? (if none, please indicate so)
-* How to change the default size of the plots
+Related modules:
+* Front-end: Home-page, Modify-subject-page, Plot-page.
+* Data: Jaratoolbox: data-loading.
+* Plot: Plot-generating.
+* File system: files for storing important data.
+
+Library:
+* os: For system call.
+* numpy: Regular python library.
+* flask: Library for Flask.
+* jinja2(optional): Path setting system.
+* datetime: Date format library.
+* time: System time library.
+* sys: Regular system library.
+* shutil: Shell command library, for moving files.
+* jaratoolbox: For loading data.
+
+Related files:
+"jaraviewerapp.py": Main file to run flask.
+"backend.py": Detailed functions and methods.
+
+Structure:
+![](https://drive.google.com/file/d/0B_HIffBcJGD3RzRwclJqSWZEcVk/view?usp=sharing)
+
+Data:
+Subjects: settings.SUBJECT_PATH
+Profile: settings.SAVE_PROFILE
+
+Input ---- front-end:
+* A form including the data of selected subjects, date, plot-types, column numbers.
+* A string for adding/deleting subjects.
+* An index number for deleting profiles.
+
+Output ---- plotting library:
+A dictionary containing: Plot-type, file-name, behavior-data.
+
+Possible change:
+* "static_group_width": Space for displaying group name for static plot
+* "static_ima_width": Space for displaying image for static plot
+* "dynamic_img_height": Height for displaying image for dynamic plot
+* "dynamic_img_width": Width for displaying image for dynamic plot
+
+About Flask:
+Flask is a good tool which can run in Python code. With flask, our program can keep running on the server, so that it can support every operations from the front-end.
