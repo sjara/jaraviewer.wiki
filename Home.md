@@ -9,6 +9,7 @@ Welcome to the jaraviewer wiki!
 
 
 ## Other docs
+* [[Installation instructions]]
 * [[Decisions to make]]
 * [[Timeline]]
 * [Coding style] (https://github.com/sjara/jaraviewer/blob/master/doc/coding_style.md)
