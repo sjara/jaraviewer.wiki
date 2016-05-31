@@ -154,6 +154,18 @@ This information will be send through POST when user submit form. And can be ret
 ## How to add new data to the profiles? 
 (give an example of how to add a parameter, such as the column number, to the profiles).
 
+Handle by backend.py and backend_extend.py. Front end, only displays saved profile data. 
+Edit front-end display by:
 
+Add select option in profileClickHandler() javascript function. 
+```javascript
+
+// data range option
+$("[name='dateRange']").val(data.dateRange);
+
+// column number
+$("#column-num option[value="+data.columNum +"]").prop("selected", true);
+
+```
 
 ## Here are the things that we did not had time to complete
