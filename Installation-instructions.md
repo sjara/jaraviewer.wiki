@@ -16,6 +16,11 @@
 <br>Note: Make sure image path exist in your directory.
 
 ## Step 5:
+
+#### Add jaraviewer to the python path of the user that's going to run that ....
+```ADDME: add more details instructions```
+
+
 #### Run
 ```` 
 $  cd to/Path/to/jaraviewer
@@ -27,9 +32,3 @@ Should we specify which version of python we are using?
 ````
 localhost:YOUR_PORT_NUMBER/jaraviewer
 ````
-
-
-
-
-
-
