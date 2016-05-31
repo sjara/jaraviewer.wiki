@@ -18,15 +18,15 @@ Library:
 * jaratoolbox: For loading data.
 
 Related files:
-"jaraviewerapp.py": Main file to run flask.
-"backend.py": Detailed functions and methods.
+* "jaraviewerapp.py": Main file to run flask.
+* "backend.py": Detailed functions and methods.
 
 Structure:
 ![](https://github.com/sjara/jaraviewer/blob/master/doc/back_end.png)
 
 Data:
-Subjects: settings.SUBJECT_PATH
-Profile: settings.SAVE_PROFILE
+* Subjects: settings.SUBJECT_PATH
+* Profile: settings.SAVE_PROFILE
 
 Input ---- front-end:
 * A form including the data of selected subjects, date, plot-types, column numbers.
