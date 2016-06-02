@@ -38,9 +38,6 @@ A dictionary containing: Plot-type, file-name, behavior-data.
 
 Possible change:
 * "static_group_width": Space for displaying group name for static plot
-* "static_ima_width": Space for displaying image for static plot
-* "dynamic_img_height": Height for displaying image for dynamic plot
-* "dynamic_img_width": Width for displaying image for dynamic plot
 
 About Flask:
 Flask is a good tool which can run in Python code. With flask, our program can keep running on the server, so that it can support every operations from the front-end.
