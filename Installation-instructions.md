@@ -13,6 +13,10 @@
 ## Step 4:
 ####Settings files 
 <br>Duplicate the settings_EXAMPLE.py into settings.py, edit that file to serve the purpose of your project.
+```
+$  cp settings_EXAMPLE.py settings.py
+ ```
+
 <br>Note: Make sure image path exist in your directory.
 
 ## Step 5:
