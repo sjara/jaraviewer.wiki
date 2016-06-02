@@ -6,7 +6,7 @@
 
 
 
-<h1>How to import the stylesheet from plot html files:</h1>
+<h3>How to import the stylesheet from plot html files:</h3>
 
 ```html
 <link rel="stylesheet" href="jaraviewer/static/dynamic_polt.css"/>
