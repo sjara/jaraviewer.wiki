@@ -1,7 +1,7 @@
 <h3>Files import</h3><hr>
-* static_plot.html
-* dynamic_polt.html
-* dynamic_plot.css
+* static_plot.html<br>
+* dynamic_polt.html<br>
+* dynamic_plot.css<br>
 * static_plot.css<br>
 
 
