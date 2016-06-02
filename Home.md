@@ -9,6 +9,7 @@ Welcome to the jaraviewer wiki!
 
 
 ## Other docs
+* [[Users Guide]]
 * [[Installation instructions]]
 * [[Decisions to make]]
 * [[Timeline]]
