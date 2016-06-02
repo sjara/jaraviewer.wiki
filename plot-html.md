@@ -1,4 +1,4 @@
-<h3>Files import</h3><hr>
+<h3>Files</h3><hr>
 * static_plot.html<br>
 * dynamic_polt.html<br>
 * dynamic_plot.css<br>
