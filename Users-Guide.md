@@ -13,4 +13,7 @@
 1. Select options normally (as if you wanted to perform a normal graph request)
 2. Select the **Save** checkbox. 
 3. Click **Submit**
-4. The profile is now saved, and should appear on the left hand side of the screen
+4. The profile is now saved, and should appear on the right hand side of the screen
+
+#Using Profiles:
+(**Need to insert information about how the profiles work. Will add Wednesday during testing session.**)
