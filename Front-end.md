@@ -170,3 +170,13 @@ $("#column-num option[value="+data.columNum +"]").prop("selected", true);
 
 ## Here are the things that we did not had time to complete
 * Issue #38 and #7 
+
+## Debug
+####Possible options but not limited to the following:
+1. Create a small app.py to run only the front-end pages that you would like to test.
+2. Run jaraviewerapp.py, debug with browser developer tool.
+
+Developer Tools
+* Google Chrome: https://developer.chrome.com/devtools
+* FireFox: https://developer.mozilla.org/en-US/docs/Tools
+* Safari: https://developer.apple.com/library/iad/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html
