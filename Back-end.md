@@ -37,7 +37,12 @@ Output ---- plotting library:
 A dictionary containing: Plot-type, file-name, behavior-data.
 
 Possible change:
-* "static_group_width": Space for displaying group name for static plot
+* EXPERIMENTER: name for the EXPERIMENTER
+* paradigm: name for the paradigm
+* static_group_width: width to show the group name in static mode
+* make_up_br: leaving a little more space horizontally for static mode
+* subject_br: the number of mice checkboxes will be showed in one line in the home page
+* link_tag: tag name for sharing link and rendering plots function, need to change the 'link_tag' in both 'jaraviewerapp.py' and 'backend.py'.
 
 About Flask:
 Flask is a good tool which can run in Python code. With flask, our program can keep running on the server, so that it can support every operations from the front-end.
