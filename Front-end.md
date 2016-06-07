@@ -176,7 +176,7 @@ $("#column-num option[value="+data.columNum +"]").prop("selected", true);
 1. Create a small app.py to run only the front-end pages that you would like to test.
 2. Run jaraviewerapp.py, debug with browser developer tool.
 
-Developer Tools
+Developer Tools Documentations
 * [Google Chrome](https://developer.chrome.com/devtools)
 * [Firefox](https://developer.mozilla.org/en-US/docs/Tools)
-* [Safari](Safari: https://developer.apple.com/library/iad/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html)
+* [Safari](https://developer.apple.com/library/iad/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html)
