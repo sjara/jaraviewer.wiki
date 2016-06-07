@@ -177,6 +177,6 @@ $("#column-num option[value="+data.columNum +"]").prop("selected", true);
 2. Run jaraviewerapp.py, debug with browser developer tool.
 
 Developer Tools
-* Google Chrome: https://developer.chrome.com/devtools
-* FireFox: https://developer.mozilla.org/en-US/docs/Tools
-* Safari: https://developer.apple.com/library/iad/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html
+* [Google Chrome](https://developer.chrome.com/devtools)
+* [Firefox](https://developer.mozilla.org/en-US/docs/Tools)
+* [Safari](Safari: https://developer.apple.com/library/iad/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html)
