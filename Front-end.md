@@ -1,9 +1,5 @@
 #Developer's documentation
 
-Below are some examples of what should be included in the developer's documentation. This is **not an exhaustive list**, you should add whatever else you think is relevant
-
-
-
 ## What files are part of your module?
  * templates/index.html
  * static/stylesheet.css
