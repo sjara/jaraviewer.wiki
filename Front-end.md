@@ -169,3 +169,4 @@ $("#column-num option[value="+data.columNum +"]").prop("selected", true);
 ```
 
 ## Here are the things that we did not had time to complete
+* Issue #38 and #7 
