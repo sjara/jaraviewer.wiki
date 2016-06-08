@@ -19,6 +19,7 @@
 Profiles are useful for saving specific data load-outs. Once you save a profile, it contains the selected mice and graph types that were selected at the time of the save. This allows any user to save a specific subject set for future use and comparison. 
 
 In order to load a profile:
+
 1. Click the desired profile on the right hand side of the screen. This will select the options saved in the profile.
 2. Select the desired date range (currently, profiles do not save date ranges)
 3. Click submit to load the graphs
