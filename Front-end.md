@@ -6,9 +6,8 @@
 
 
 ## What other files does it interact with or depend on? (File's Dependencies)
- * Interacts with backend.py, backend_extend.py, and app.py for front-end testing
+ * Interacts with jaraviewer.py, backend.py, and ~/test/Flask/app.py for front-end testing
 
-```FIXME: Let's review these names once we deploy the system```
 
 ## What libraries are used? what is each library used for? (this is what you wrote on Slack)
 ####Bootstrap
@@ -45,8 +44,8 @@ In addition, saved profiles are displayed with profileClickHandler() function in
 ### Subjects:
 
 #### How to change button color:
-Subjects Buttons are dynamically created in back_end_extend.py, and passed as a variable in back_end.py to index.html
-In order to modify button style, locate back_end_extend.py, and edit input class.
+Subjects Buttons are dynamically created in backend.py, and passed as a variable in jaraviewerapp.py to index.html
+In order to modify button style, locate backend.py, and edit input class.
 
 This is the function that generates subject buttons. (You may notice that they are actually input type checkbox. They look like regular buttons, however they function like checkboxes to allow users to select on more than subjects.)
 ``` python
@@ -81,26 +80,26 @@ Locate in templates/index.html
             
         <input type="checkbox" id="psychometric" value="psychometric" name="plotType" class="hidden_plot">
         <label class="label_item" for="psychometric">
-            <img src="static/img/line.png">
+            <img src="static/line.png">
             <div class="label_name">Psychometric</div>    
         </label>
         
         <input type="checkbox" id="summary" value="summary" name="plotType" class="hidden_plot">
         <label class="label_item" for="summary">
-            <img src="static/img/bar.png">
+            <img src="static/bar.png">
             <div class="label_name">Summary</div>
         </label>
         
         <input type="checkbox" id="dynamics" value="dynamics" name="plotType" class="hidden_plot">
         <label class="label_item" for="dynamics">
-            <img src="static/img/stats.png">
+            <img src="static/stats.png">
             <div class="label_name">Dynamics</div>
         </label>
     </div>
 </div>
 ```
 
-Add images to static/img folder, and identify new file path ``<img src="static/img/newfile.png"> ``.
+Add images to static folder, and identify new file path ``<img src="static/newfile.png"> ``.
 Images are currently in PNG format size 32x32. 
 
 
@@ -144,13 +143,13 @@ Example: Selecting Width of Plots
 ```
 The code example above can be be used to add a new select tag for selecting plot width. Add this code to the index.html file to where you want it to be. It can be below or above other `<div class="form-group">`.
 
-This information will be send through POST when user submit form. And can be retrieved on back_end.py in the execute funtion with `width = str(request.form['widthNum'])`
+This information will be send through POST when user submit form. And can be retrieved on jaraviewerapp.py in the execute function with `width = str(request.form['widthNum'])`
 
 
 ## How to add new data to the profiles? 
 (give an example of how to add a parameter, such as the column number, to the profiles).
 
-Handle by backend.py and backend_extend.py. Front end, only displays saved profile data. 
+Handle by jaraviewerapp.py and backend.py. Front end, only displays saved profile data. 
 Edit front-end display by:
 
 Add select option in profileClickHandler() javascript function. 
