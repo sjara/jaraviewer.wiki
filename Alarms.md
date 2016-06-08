@@ -1,8 +1,32 @@
 # User documentation #
-## Setting up alarm ##
+## Installing alarm ##
 1. Install jaratoolbox as described in the jaratoolbox README
-2. Go to alarm_conf.py and fill in the location to auth.txt, and the filename of the logging file
-3. Create an Alarm object, passing in the relevant subjects, the "subscribers" (or those to email) of the alarm, whether to log the alarm, and the types of alerts you want into the constructor. Example:
+2. Clone this repository and CD into the alarm directory
+```
+git clone https://github.com/sjara/jaraviewer.git
+cd jaraviewer/alarm
+```
+3. Move alarm_conf_EXAMPLE.py to alarm_conf.py, auth_EXAMPLE.txt to auth.txt, and user_alarms_EXAMPLE.py to user_alarms.py
+```
+mv alarm_conf_EXAMPLE.py alarm_conf.py
+mv auth_EXAMPLE.txt auth.txt
+mv user_alarms_EXAMPLE.py user_alarms.py
+```
+4. Go to alarm_conf.py and fill in the location to auth.txt, as well as the filename of the logging file
+5. Test to see if alarm is working by opening up user_alarms.py, uncommenting the examples, and running user_alarms.py. If everything went correctly, you should see at the very least an alert that there is no data for "thisAnimalDoesn'tExist" (you could potentially see more than that, depending on the data you're working with).
+
+```
+jaraviewer/alarm$ python user_alarms.py 
+...
+To: missingDataAlert@uoregon.edu
+From: username@uoregon.edu
+Subject: Alert: Missing data
+Body: Missing data for thisAnimalDoesn'tExist.
+...
+```
+
+## Creating an Alarm ##
+1. Create an Alarm object, passing in the relevant subjects, the "subscribers" (or those to email) of the alarm, whether to log the alarm, and the types of alerts you want into the constructor. Example:
     
     ```Python
     # Create an alarm that alerts foo@uoregon.edu when adap021's
@@ -20,7 +44,7 @@
     multiAlarm = Alarm(threshold = 0.5, belowThreshold = True, aboveThreshold = True, missingData = True, subjects = ["adap021, adap022, adap033"], subscribers = ["foo@uroegon.edu", "bar@uoregon.edu", "baz@uoregon.edu"])
     ```
 
-4. After the alarm object is created, call "alert()" to have it search through the data and send out alerts as necessary. Full example below:
+2. After the alarm object is created, call "alert()" to have it search through the data and send out alerts as necessary. Full example below:
 
     ```Python
     # Create a basic alarm object
