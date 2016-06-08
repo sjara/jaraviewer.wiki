@@ -25,12 +25,12 @@ Body: Missing data for thisAnimalDoesn'tExist.
 ...
 ```
 
-## Creating an Alarm ##
+## Creating new alarms ##
 1. Create an Alarm object, passing in the relevant subjects, the "subscribers" (or those to email) of the alarm, whether to log the alarm, and the types of alerts you want into the constructor. Example:
     
     ```Python
     # Create an alarm that alerts foo@uoregon.edu when adap021's
-    #  average performance is below the passed in threshold of 0.5. 
+    # average performance is below the passed in threshold of 0.5. 
     belowAlarm = Alarm(threshold = 0.5, belowThreshold = True, subjects = ["adap021"], subscribers = ["foo@uoregon.edu"])
 
     # Create an alarm that alerts bar@uoregon.edu and baz@uoregon.edu when adap021 or adap022's average 
@@ -55,7 +55,7 @@ Body: Missing data for thisAnimalDoesn'tExist.
     ```
 
 ## Examples ##
-Working examples of the alarms are in user_alarms.py. To run the examples, uncomment them, and simply call "alarms.py", like so;
+Working examples of the alarms are in user_alarms.py. To run the examples, uncomment them, and simply call "user_alarms.py", like so;
     ```
     $ python user_alarms.py
     ```
@@ -95,7 +95,7 @@ If you want logging on for a certain alarm, pass in ```log = True``` to a given 
 # Developer documentation #
 ## Dependencies ##
 * Jaratoolbox - Used for finding and reading in data.
-* Alarm_settings.py - Used for getting the animals to check for data for, and the emails for who to alert.
+* Alarm_conf.py - Used for setting log filenames and the path to auth.txt
 * auth.txt - Contains the user/pass for email sending account
 
 ## Module contents ##
@@ -135,7 +135,7 @@ To add a new alarm, a new boolean flag for the new alarm (that is by default set
 
 After the alarm is implemented in the alarm class, the only thing left to do is create a new alarm that uses it, as shown below.  
 
-    <alarms.py>
+    <user_alarms.py>
     ...
     exactAlarm = Alarm(exactlyPoint71 = True, subjects = ["animal1", "animal2"], subscribers = ["me@uoregon.edu"])
     ...
@@ -143,9 +143,3 @@ After the alarm is implemented in the alarm class, the only thing left to do is 
 ## Extension ideas ##
 Below is a (non-comprehensive) list of ideas for extending the functionality of alarms:
 * Sending only one email per alarm, rather than one email per alert detected. This idea was scrapped due to time constraints, but is seemingly trivial to implement. It would simply require keeping a list of alerts generated and then sending them all out in one email once execution has finished. 
-
-## Things to include in the developer's documentation
-
-Below are some examples of what should be included in the developer's documentation. This is **not an exhaustive list**, you should add whatever else you think is relevant:
-* How to install the system and set up the sender's email information?
-
