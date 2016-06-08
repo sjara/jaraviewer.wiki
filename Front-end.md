@@ -6,7 +6,8 @@
 
 
 ## What other files does it interact with or depend on? (File's Dependencies)
- * Interacts with jaraviewer.py, backend.py, and ~/test/Flask/app.py for front-end testing
+ * jaraviewerapp.py interacts with backend.py 
+ * front-end testing uses ~/test/Flask/app.py
 
 
 ## What libraries are used? what is each library used for? (this is what you wrote on Slack)
