@@ -1,6 +1,6 @@
 ## Step 1:
 ####Install JaraToolbox: 
-(include link to installation guide)
+Link to installation guide: https://github.com/sjara/jaratoolbox
 
 ## Step 2: 
 ####Install dependencies (all packages)
