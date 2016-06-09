@@ -120,7 +120,31 @@ Border thickness: "2px" adjust according to fit situation <br>
 Border style: "inset" can pick other border style. More [CSS borders](http://www.w3schools.com/css/css_border.asp) options.
 
 
+## Checks if plot types or subjects are selected
+The valthisform() functions checks if any subject or plot type checkboxes are selected. 
+For instance, if no subject checkbox is selected, then it will change the attribute format to require, which requires user to select at least one checkbox in order to proceed. If the user attempts to proceed without selecting a subject checkbox, then he or she will see a pop up screen telling them to please select one subject. Then the user can close the pop up screen and select a subject checkbox and move on to the next step or submitting the request if all fields are selected properly. Vice versa for the plot type checkboxes, it will require user to select at least one plot type in order to submit the request. 
 
+``` javascript
+function valthisform(){
+                    
+     // catching subject checkboxes
+     if( $("[name='subject']:checked").length == 0){
+     	alert("Please select a subject.");
+     	$("[name='subject']").attr("required", "required");
+     } else {
+     	$("[name=subject]").removeAttr("required");
+     }
+
+     // catching plottype checkboxes
+     if( $("[name='plotType']:checked").length == 0){
+     	alert("Please select a plot type.");
+     	$("[name='plotType']").attr("required", "required");
+     	
+     } else {
+     	$("[name=plotType]").removeAttr("required");
+     }
+}
+````
 
 
 ## How to add a new parameter to the front end? 
